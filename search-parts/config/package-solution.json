@@ -1,0 +1,98 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+    "solution": {
+        "name": "PnP Modern Search - HealthBC - v4",
+        "id": "b72ed0fe-070a-4bc6-af0b-6bc13376e8c7",
+        "version": "4.23.3.2",
+        "includeClientSideAssets": true,
+        "skipFeatureDeployment": true,
+        "isDomainIsolated": false,
+        "webApiPermissionRequests": [
+            {
+                "resource": "Microsoft Graph",
+                "scope": "Presence.Read.All"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "User.Read"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "Files.Read.All"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "People.Read"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "Contacts.Read"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "User.Read.All"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "Mail.Read"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "Calendars.Read"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "Sites.Read.All"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "ExternalItem.Read.All"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "Chat.Read"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "Chat.ReadWrite"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "ChannelMessage.Read.All"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "Bookmark.Read.All"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "Acronym.Read.All"
+            },
+            {
+                "resource": "Microsoft Graph",
+                "scope": "GroupMember.Read.All"
+            }
+        ],
+        "metadata": {
+            "shortDescription": {
+                "default": "HealthBC PnP Modern Search web parts"
+            },
+            "longDescription": {
+                "default": "HealthBC build of PnP Modern Search with separate solution and component IDs"
+            },
+            "screenshotPaths": [],
+            "videoUrl": "",
+            "categories": []
+        },
+        "developer": {
+            "mpnId": "",
+            "name": "PnP Team",
+            "termsOfUseUrl": "https://github.com/microsoft-search/pnp-modern-search/blob/main/LICENSE",
+            "privacyUrl": "",
+            "websiteUrl": ""
+        }
+    },
+    "paths": {
+        "zippedPackage": "solution/pnp-modern-search-parts-v4-healthbc.sppkg"
+    }
+}

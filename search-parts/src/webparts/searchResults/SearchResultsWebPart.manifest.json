@@ -1,0 +1,79 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+    "id": "5fc529e8-d90d-46b1-998b-600f363f3e12",
+    "alias": "pnpSearchResultsWebPart",
+    "componentType": "WebPart",
+    "version": "*",
+    "manifestVersion": 2,
+    "requiresCustomScript": false,
+    "supportsFullBleed": true,
+    "supportedHosts": [
+        "SharePointWebPart",
+        "TeamsTab",
+        "SharePointFullPage",
+        "TeamsPersonalApp"
+    ],
+    "supportsThemeVariants": true,
+    "preconfiguredEntries": [
+        {
+            "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+            "group": {
+                "default": "Other"
+            },
+            "title": {
+                "default": "PnP - Search Results - HealthBC",
+                "fr-fr": "PnP - Résultats de recherche - HealthBC",
+                "pl-pl": "PnP - Wyniki wyszukiwania - HealthBC",
+                "da-dk": "PnP - Søgeresultater - HealthBC",
+                "de-de": "PnP - Suchergebnisse - HealthBC",
+                "es-es": "PnP - Resultados de la búsqueda - HealthBC",
+                "fi-fi": "PnP - Hakutulokset - HealthBC",
+                "nb-no": "PnP - Søkeresultater - HealthBC",
+                "nl-nl": "PnP - Zoekresultaten - HealthBC",
+                "pt-br": "PnP - Procurar Resultados - HealthBC",
+                "sv-se": "PnP - Sökresultat - HealthBC",
+                "it-it": "PnP - Risultati di Ricerca - HealthBC"
+            },
+            "description": {
+                "default": "Displays JSON based data using customizable templates",
+                "fr-fr": "Affiche des données de multiples source de données au format JSON selon des modèles d'affichage personnalisables.",
+                "pl-pl": "Wyświetla dane typu JSON używając konfigurowalnych szablonów",
+                "it-it": "Visualizza dati basati su JSON utilizzando modelli personalizzabili"
+            },
+            "officeFabricIconFontName": "SearchAndApps",
+            "properties": {
+                "documentationLink": "https://microsoft-search.github.io/pnp-modern-search/",
+                "allowWebPartConnections": true
+            }
+        },
+        {
+            "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+            "group": {
+                "default": "Other"
+            },
+            "title": {
+                "default": "PnP - Search Rollup - HealthBC",
+                "fr-fr": "PnP - Compilation de recherche - HealthBC",
+                "pl-pl": "PnP - Kompilacja wyszukiwania - HealthBC",
+                "da-dk": "PnP - Søgesamling - HealthBC",
+                "de-de": "PnP - Suchzusammenstellung - HealthBC",
+                "es-es": "PnP - Compilación de búsqueda - HealthBC",
+                "fi-fi": "PnP - Hakukokoelma - HealthBC",
+                "nb-no": "PnP - Søkesamling - HealthBC",
+                "nl-nl": "PnP - Zoekcompilatie - HealthBC",
+                "pt-br": "PnP - Compilação de pesquisa - HealthBC",
+                "sv-se": "PnP - Söksammanställning - HealthBC",
+                "it-it": "PnP - Riepilogo di Ricerca - HealthBC"
+            },
+            "description": {
+                "default": "To be used for content roll-up and allow lazy loading",
+                "it-it": "Da utilizzare per il riepilogo dei contenuti e per consentire il caricamento ritardato"
+            },
+            "officeFabricIconFontName": "SearchAndApps",
+            "properties": {
+                "documentationLink": "https://microsoft-search.github.io/pnp-modern-search/",
+                "allowWebPartConnections": false
+            }
+        }
+    ]
+}

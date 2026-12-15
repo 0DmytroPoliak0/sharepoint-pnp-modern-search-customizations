@@ -1,0 +1,54 @@
+{
+    "name": "@pnp/modern-search-extensibility",
+    "description": "Base library for creating PnP Modern Search extensions",
+    "version": "2.0.1",
+    "private": false,
+    "main": "lib/index.js",
+    "types": "lib/index.d.ts",
+    "files": [
+        "lib/**/*"
+    ],
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "build": "tsc -p tsconfig.json"
+    },
+    "devDependencies": {
+        "@types/react": "17.0.45",
+        "@types/react-dom": "17.0.17",
+        "typescript": "5.8.3"
+    },
+    "dependencies": {
+        "@webcomponents/custom-elements": "^1.6.0",
+        "handlebars": "4.7.9",
+        "tslib": "2.3.1"
+    },
+    "peerDependencies": {
+        "react": ">=16.8.0",
+        "react-dom": ">=16.8.0"
+    },
+    "resolutions": {
+        "@types/react": "17.0.45"
+    },
+    "directories": {
+        "lib": "lib"
+    },
+    "bugs": {
+        "url": "https://github.com/microsoft-search/pnp-modern-search/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/microsoft-search/pnp-modern-search.git",
+        "directory": "search-extensibility"
+    },
+    "license": "MIT",
+    "keywords": [
+        "sharepoint",
+        "office365",
+        "tools",
+        "spfx",
+        "framework"
+    ],
+    "engines": {
+        "node": ">=22.14.0 < 23.0.0"
+    }
+}
